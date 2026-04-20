@@ -1,0 +1,22 @@
+# Model weights
+*.safetensors
+*.pt
+*.pth
+*.bin
+
+# Cache
+unsloth_compiled_cache/
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Checkpoints (keep config, ignore weights)
+checkpoint-*/optimizer.pt
+checkpoint-*/rng_state.pth
+checkpoint-*/scheduler.pt
+checkpoint-*/training_args.bin
+
+# nanoGPT (separate repo)
+nanoGPT/
